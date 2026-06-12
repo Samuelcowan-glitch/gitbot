@@ -3,15 +3,15 @@
    ========================================================= */
 
 :root {
-  --ink:        #16202e;   /* deep navy / charcoal     */
-  --ink-soft:   #243446;
-  --cream:      #f6f2ea;   /* warm off-white           */
-  --cream-deep: #ece5d8;
-  --brass:      #b08d57;   /* gold / brass accent      */
-  --brass-dark: #97744119;
-  --text:       #33373d;
-  --muted:      #6b7280;
-  --line:       rgba(22, 32, 46, 0.12);
+  --ink:        #0e1f44;   /* dark blue (primary)      */
+  --ink-soft:   #1c3160;
+  --cream:      #ffffff;   /* white background         */
+  --cream-deep: #eef2f8;   /* very light blue-grey     */
+  --brass:      #c1121f;   /* red accent               */
+  --brass-dark: rgba(193, 18, 31, 0.10);
+  --text:       #1f2937;
+  --muted:      #5b6675;
+  --line:       rgba(14, 31, 68, 0.12);
   --white:      #ffffff;
 
   --serif: "Cormorant Garamond", "Times New Roman", Georgia, serif;
@@ -96,7 +96,7 @@ h1, h2, h3, h4 {
   transition: background 0.5s var(--ease), padding 0.5s var(--ease), box-shadow 0.5s var(--ease);
 }
 .site-header.scrolled {
-  background: rgba(246, 242, 234, 0.96);
+  background: rgba(255, 255, 255, 0.97);
   backdrop-filter: blur(8px);
   padding: 16px 0;
   box-shadow: 0 1px 0 var(--line);
@@ -201,8 +201,8 @@ h1, h2, h3, h4 {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(105deg, rgba(13,20,30,0.82) 0%, rgba(13,20,30,0.45) 45%, rgba(13,20,30,0.15) 100%),
-    radial-gradient(120% 120% at 80% 10%, rgba(176,141,87,0.18) 0%, transparent 55%);
+    linear-gradient(105deg, rgba(14,31,68,0.85) 0%, rgba(14,31,68,0.48) 45%, rgba(14,31,68,0.15) 100%),
+    radial-gradient(120% 120% at 80% 10%, rgba(193,18,31,0.22) 0%, transparent 55%);
   mix-blend-mode: normal;
 }
 /* special effect: subtle moving sheen */
@@ -277,7 +277,7 @@ h1, h2, h3, h4 {
 .page-hero::after {
   content: "";
   position: absolute; inset: 0;
-  background: linear-gradient(180deg, rgba(13,20,30,0.55), rgba(13,20,30,0.85));
+  background: linear-gradient(180deg, rgba(14,31,68,0.58), rgba(14,31,68,0.88));
 }
 .page-hero .container { position: relative; z-index: 2; }
 .page-hero h1 { color: var(--white); font-size: clamp(2.4rem, 5vw, 4rem); }
@@ -415,7 +415,7 @@ section { position: relative; }
 .cta-band::before {
   content: "";
   position: absolute; inset: 0;
-  background: radial-gradient(80% 120% at 50% 0%, rgba(176,141,87,0.20), transparent 60%);
+  background: radial-gradient(80% 120% at 50% 0%, rgba(193,18,31,0.28), transparent 60%);
 }
 .cta-band .container { position: relative; z-index: 2; }
 .cta-band h2 { color: var(--white); font-size: clamp(2rem, 4vw, 3.2rem); }

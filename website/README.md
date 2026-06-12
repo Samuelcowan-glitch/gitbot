@@ -2,8 +2,8 @@
 
 A boutique real estate property consultancy website for **Cowan &amp; Rutter**,
 based on the King's Road in Chelsea, London. This is a static refresh of
-[cowanandrutter.co.uk](https://www.cowanandrutter.co.uk/), adopting an elegant,
-boutique theme of deep navy, warm cream and brass/gold accents.
+[cowanandrutter.co.uk](https://www.cowanandrutter.co.uk/), adopting a sharp,
+confident theme of dark blue, red and white.
 
 ## Pages
 
@@ -29,7 +29,7 @@ website/
 ## Design
 
 - **Typography:** Cormorant Garamond (serif headings) + Jost (sans body), via Google Fonts.
-- **Palette:** Ink navy `#16202e`, warm cream `#f6f2ea`, brass `#b08d57`.
+- **Palette:** Dark blue `#0e1f44`, red `#c1121f`, white `#ffffff`.
 - **Effects:** Cinematic hero animation, scroll-reveal sections, sticky translucent header, responsive mobile navigation.
 
 ## Viewing locally
